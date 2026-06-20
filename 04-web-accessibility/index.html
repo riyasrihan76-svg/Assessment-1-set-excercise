@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Wandering Photographer - Travel Print Shop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Skip link lets keyboard and screen reader users jump straight to
+         the main content, bypassing the repeated header links -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+      <h1>The Wandering Photographer</h1>
+
+      <!-- The basket is a real, keyboard-focusable link with a clear
+           accessible name. The icon is decorative and hidden from
+           screen readers, since the visible text label already
+           describes the purpose of the link. -->
+      <a class="basket-link" href="checkout.html">
+        <img src="images/shopping.svg" alt="" class="basket-icon" />
+        <span>View basket</span>
+      </a>
+    </header>
+
+    <main id="main-content">
+      <h2 class="visually-hidden">Available prints</h2>
+
+      <ul class="photo-list">
+        <!-- Each photo is a self-contained list item: image, a caption
+             that is programmatically associated with the image via
+             <figure>/<figcaption>, and an "Add to basket" button with
+             an accessible name that identifies which photo it adds. -->
+        <li>
+          <figure class="photo-card">
+            <img
+              src="images/OceanPhoto.jpg"
+              alt="A person sitting on a chalky white cliff edge looking out over a calm blue ocean at sunset"
+            />
+            <figcaption>
+              This was from a fabulous trip to the coast of Greenland with
+              my family. The water was lovely &ndash; but very cold!
+            </figcaption>
+          </figure>
+          <button type="button">
+            Add &ldquo;Greenland coast&rdquo; photo to basket
+          </button>
+        </li>
+
+        <li>
+          <figure class="photo-card">
+            <img
+              src="images/BridgePhoto.jpg"
+              alt="Looking up at the red towers and suspension cables of the Golden Gate Bridge against a blue sky"
+            />
+            <figcaption>
+              A picture of the Golden Gate Bridge. New York! New York!
+            </figcaption>
+          </figure>
+          <button type="button">
+            Add &ldquo;Golden Gate Bridge&rdquo; photo to basket
+          </button>
+        </li>
+
+        <li>
+          <figure class="photo-card">
+            <img
+              src="images/ValleyPhoto.jpg"
+              alt="An aerial view of a wide, cloud-covered river valley carved between forested mountains"
+            />
+            <figcaption>
+              Another great photo from Greenland. It&rsquo;s a river valley
+              where a glacier used to be.
+            </figcaption>
+          </figure>
+          <button type="button">
+            Add &ldquo;Greenland river valley&rdquo; photo to basket
+          </button>
+        </li>
+
+        <li>
+          <figure class="photo-card">
+            <img
+              src="images/WaterfallPhoto.jpg"
+              alt="A tall waterfall cascading over mossy green rocks into a pool below"
+            />
+            <figcaption>
+              The waterfall made such a lovely sound. I could have fallen
+              asleep!
+            </figcaption>
+          </figure>
+          <button type="button">
+            Add &ldquo;Waterfall&rdquo; photo to basket
+          </button>
+        </li>
+      </ul>
+    </main>
+
+    <footer>
+      <p>Copyright The Wandering Photographer 2018.</p>
+
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">About me</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
