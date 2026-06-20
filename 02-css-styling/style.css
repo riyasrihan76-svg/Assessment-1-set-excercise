@@ -1,0 +1,82 @@
+/* ---------------------------------------------------
+   Set Exercise 2: CSS Styling
+   Styles for the "Our Story" page
+--------------------------------------------------- */
+
+/* Reset default margin/padding and use border-box sizing everywhere */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background fills the whole viewport with a light grey */
+body {
+  background-color: #cccccc;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: #1a1a1a;
+  line-height: 1.6;
+  padding: 40px 16px;
+}
+
+/* The white "card" that holds all of the content.
+   Width is constrained so the text doesn't stretch too wide,
+   and it is centred horizontally on the page. */
+.card {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 48px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings use a bold, condensed, all-caps display font to match
+   the screenshot's chunky green title style */
+h1,
+h2,
+h3 {
+  font-family: "Arial Black", "Arial Narrow Bold", Impact, sans-serif;
+  color: #419511;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: 3.2rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 1.9rem;
+  margin-top: 40px;
+}
+
+/* Paragraph spacing so blocks of text are easy to read */
+p {
+  margin-bottom: 18px;
+  font-size: 1rem;
+}
+
+/* The "Did you know?" highlight box: green background with white text,
+   rounded corners, and its own internal padding */
+.highlight-box {
+  background-color: #419511;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 24px 28px;
+  margin: 32px 0;
+}
+
+.highlight-box h3 {
+  color: #ffffff;
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+}
+
+.highlight-box p {
+  margin-bottom: 0;
+  color: #ffffff;
+}
