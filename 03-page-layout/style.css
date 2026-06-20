@@ -1,0 +1,87 @@
+/* ---------------------------------------------------
+   Set Exercise 3: Page Layout
+   Styles for J's Gallery page
+--------------------------------------------------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+/* ---------- Header ---------- */
+
+header {
+  background-color: #e3e3e3;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+header nav a {
+  margin: 0 16px;
+  font-size: 1.2rem;
+  color: #1a3fa0;
+}
+
+/* ---------- Intro section: text + featured image side by side ---------- */
+
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 20px;
+  background-color: #e3e3e3;
+  padding: 20px;
+}
+
+.intro-text {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.intro-text p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.intro-image {
+  flex: 1 1 400px;
+  max-width: 480px;
+  height: auto;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Gallery: equal-height rows, no gaps between items ---------- */
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.gallery-item {
+  /* Every item is the same height; flex-grow lets wider items (by
+     aspect ratio) take up proportionally more width so each row fills
+     the full width of the page with no gaps. */
+  height: 260px;
+  flex-grow: 1;
+  object-fit: cover;
+  min-width: 0;
+}
+
+video.gallery-item {
+  background-color: #000;
+}
